@@ -35,5 +35,3 @@ También soy parte de WebAndes, desde donde mantenemos Andes en Red y Proyectos 
 - **Frontend:** TypeScript, JavaScript, React, Next.js
 - **Datos:** PostgreSQL, MySQL
 - **Entorno:** Docker, Linux, Git
-
-<sub>Se programa mejor de noche, con lo-fi y un matecito al lado.</sub>
