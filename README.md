@@ -7,6 +7,8 @@
 
 Trabajo en Consulting Tecco, donde desarrollamos ERPs, CRMs y portales para empresas. Casi todos los días estoy entre TypeScript, PostgreSQL y Laravel, resolviendo cosas como ventas, planillas, contabilidad y permisos.
 
+También acepto proyectos de desarrollo por mi cuenta. Si tienes uno en mente, [escríbeme](mailto:hecmru@gmail.com).
+
 [LinkedIn](https://linkedin.com/in/hector-rocha-shuan-521781319) · [hecmru@gmail.com](mailto:hecmru@gmail.com)
 
 ## En qué trabajo
@@ -24,7 +26,7 @@ Trabajo en Consulting Tecco, donde desarrollamos ERPs, CRMs y portales para empr
 - **Estelar Sanguchería Peruana:** carta digital, pedidos y zonas de delivery que el negocio administra solo. Laravel y TypeScript.
 - **[COREECO Scanner](https://github.com/Gambi2204/coreeco-scanner):** control de asistencia con código QR para un evento de tres días en Huaraz. JavaScript y Google Apps Script.
 
-La mayoría de estos repositorios son privados. Si quieres saber más de alguno, [escríbeme](mailto:hecmru@gmail.com).
+La mayoría de estos repositorios son privados. Si quieres saber más de alguno, pregúntame.
 
 También soy parte de WebAndes, desde donde mantenemos Andes en Red y Proyectos Robles.
 
