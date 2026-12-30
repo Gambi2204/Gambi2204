@@ -15,10 +15,10 @@ También acepto proyectos de desarrollo por mi cuenta. Si tienes uno en mente, [
 
 **Ecosistema TECCO**
 
-- **TECCO Platform:** la plataforma que conecta los sistemas de la empresa, con una consola interna y un portal para clientes. La hacemos en equipo con .NET, Next.js y PostgreSQL.
+- **[TECCO Platform](https://platformtecco.com/):** la plataforma que conecta los sistemas de la empresa, con una consola interna y un portal para clientes. La hacemos en equipo con .NET, Next.js y PostgreSQL.
 - **TECCO Service:** ERP multiempresa con punto de venta para grifos y distribuidoras de combustible. Next.js, TypeScript y PostgreSQL.
 - **TECCO Gym:** sistema para gimnasios con membresías, clases, pagos y asistencia. Laravel.
-- **Web de Consulting Tecco:** sitio corporativo y panel de ventas. Laravel y Filament.
+- **[Web de Consulting Tecco](https://consultingtecco.com/):** sitio corporativo y panel de ventas. Laravel y Filament.
 
 **Otros proyectos**
 
