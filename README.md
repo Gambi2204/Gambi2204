@@ -23,10 +23,9 @@ También acepto proyectos de desarrollo por mi cuenta. Si tienes uno en mente, [
 **Otros proyectos**
 
 - **[Andes en Red](https://andesenred.site):** portal de noticias con flujo editorial, newsletter y métricas propias. Laravel y MySQL.
-- **Estelar Sanguchería Peruana:** carta digital, pedidos y zonas de delivery que el negocio administra solo. Laravel y TypeScript.
-- **[COREECO Scanner](https://github.com/Gambi2204/coreeco-scanner):** control de asistencia con código QR para un evento de tres días en Huaraz. JavaScript y Google Apps Script.
+- **[Estelar Sanguchería Peruana](https://estelarperu.com):** carta digital, pedidos y zonas de delivery que el negocio administra solo. Laravel y TypeScript.
 
-La mayoría de estos repositorios son privados. Si quieres saber más de alguno, pregúntame.
+Los repositorios son privados. Si quieres saber más de alguno, pregúntame.
 
 También soy parte de WebAndes, desde donde mantenemos Andes en Red y Proyectos Robles.
 
