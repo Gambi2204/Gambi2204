@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Héctor Rocha">
 </picture>
 
-**Desarrollador full-stack y estudiante de Ingeniería de Sistemas e Informática.**
+**Desarrollador full-stack y Bachiller de Ingeniería de Sistemas e Informática.**
 
 Trabajo en Consulting Tecco, donde desarrollamos ERPs, CRMs y portales para empresas. Casi todos los días estoy entre TypeScript, PostgreSQL y Laravel, resolviendo cosas como ventas, planillas, contabilidad y permisos.
 
