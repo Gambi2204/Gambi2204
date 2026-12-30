@@ -3,22 +3,36 @@
   <img src="assets/header-light.svg" width="100%" alt="Héctor Rocha">
 </picture>
 
-**Desarrollador web full-stack y estudiante de Ingeniería de Sistemas e Informática.**
+**Desarrollador full-stack y estudiante de Ingeniería de Sistemas e Informática.**
 
-Hago sitios y herramientas web, sobre todo con Laravel, PHP y JavaScript. Me gustan las interfaces simples y automatizar lo que se repite. Ahora estoy metido en arquitectura backend, diseño de APIs y despliegue de aplicaciones.
+Trabajo en Consulting Tecco, donde desarrollamos ERPs, CRMs y portales para empresas. Casi todos los días estoy entre TypeScript, PostgreSQL y Laravel, resolviendo cosas como ventas, planillas, contabilidad y permisos.
 
-[webandes.org](https://webandes.org) · [LinkedIn](https://linkedin.com/in/hector-rocha-shuan-521781319) · [hecmru@gmail.com](mailto:hecmru@gmail.com)
+[LinkedIn](https://linkedin.com/in/hector-rocha-shuan-521781319) · [hecmru@gmail.com](mailto:hecmru@gmail.com)
 
-## Proyecto principal
+## En qué trabajo
 
-En **[WebAndes](https://webandes.org)** desarrollo landing pages, herramientas internas y algunos experimentos SaaS. Está en producción, hecho con Laravel, PHP, MySQL y JavaScript.
+**Ecosistema TECCO**
 
-Estoy abierto a trabajos freelance y colaboraciones. Si tienes algo en mente, [escríbeme](mailto:hecmru@gmail.com).
+- **TECCO Platform:** la plataforma que conecta los sistemas de la empresa, con una consola interna y un portal para clientes. La hacemos en equipo con .NET, Next.js y PostgreSQL.
+- **TECCO Service:** ERP multiempresa con punto de venta para grifos y distribuidoras de combustible. Next.js, TypeScript y PostgreSQL.
+- **TECCO Gym:** sistema para gimnasios con membresías, clases, pagos y asistencia. Laravel.
+- **Web de Consulting Tecco:** sitio corporativo y panel de ventas. Laravel y Filament.
+
+**Otros proyectos**
+
+- **[Andes en Red](https://andesenred.site):** portal de noticias con flujo editorial, newsletter y métricas propias. Laravel y MySQL.
+- **Estelar Sanguchería Peruana:** carta digital, pedidos y zonas de delivery que el negocio administra solo. Laravel y TypeScript.
+- **[COREECO Scanner](https://github.com/Gambi2204/coreeco-scanner):** control de asistencia con código QR para un evento de tres días en Huaraz. JavaScript y Google Apps Script.
+
+La mayoría de estos repositorios son privados. Si quieres saber más de alguno, [escríbeme](mailto:hecmru@gmail.com).
+
+También soy parte de WebAndes, desde donde mantenemos Andes en Red y Proyectos Robles.
 
 ## Stack
 
-- **Backend:** PHP, Laravel, Node.js, MySQL
-- **Frontend:** JavaScript, React, HTML, CSS
-- **Entorno:** Linux, Git, GitHub, VS Code
+- **Backend:** PHP, Laravel, Node.js, C# y .NET
+- **Frontend:** TypeScript, JavaScript, React, Next.js
+- **Datos:** PostgreSQL, MySQL
+- **Entorno:** Docker, Linux, Git
 
-<sub>Casi todo esto se escribió de noche, con lo-fi y un matecito al lado.</sub>
+<sub>Se programa mejor de noche, con lo-fi y un matecito al lado.</sub>
