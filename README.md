@@ -11,6 +11,12 @@ También acepto proyectos de desarrollo por mi cuenta. Si tienes uno en mente, [
 
 [LinkedIn](https://linkedin.com/in/hector-rocha-shuan-521781319) · [hecmru@gmail.com](mailto:hecmru@gmail.com)
 
+## Código abierto
+
+**[Brotea](https://github.com/Gambi2204/brotea)** es una app de finanzas personales en soles. Lee los avisos de Yape, BCP y BBVA que llegan al correo, clasificas cada gasto con un toque y tus metas de ahorro crecen como plantas. TypeScript, React y Cloudflare.
+
+[Probarla con datos de ejemplo](https://brotea.gambi2204.workers.dev) · [Ayudar a sumar más bancos](https://github.com/Gambi2204/brotea/blob/main/CONTRIBUTING.md)
+
 ## En qué trabajo
 
 **Ecosistema TECCO**
@@ -25,7 +31,7 @@ También acepto proyectos de desarrollo por mi cuenta. Si tienes uno en mente, [
 - **[Andes en Red](https://andesenred.site):** portal de noticias con flujo editorial, newsletter y métricas propias. Laravel y MySQL.
 - **[Estelar Sanguchería Peruana](https://estelarperu.com):** carta digital, pedidos y zonas de delivery que el negocio administra solo. Laravel y TypeScript.
 
-Los repositorios son privados. Si quieres saber más de alguno, pregúntame.
+Los repositorios de estos proyectos son privados. Si quieres saber más de alguno, pregúntame.
 
 También soy parte de WebAndes, desde donde mantenemos Andes en Red y Proyectos Robles.
 
