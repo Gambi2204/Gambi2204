@@ -17,6 +17,10 @@ También acepto proyectos de desarrollo por mi cuenta. Si tienes uno en mente, [
 
 [Probarla con datos de ejemplo](https://brotea.gambi2204.workers.dev) · [Ayudar a sumar más bancos](https://github.com/Gambi2204/brotea/blob/main/CONTRIBUTING.md)
 
+**[Ojito](https://github.com/Gambi2204/ojito)** revisa un repo de GitHub y te dice si se te escapó una clave, un `.env`, una base de datos o tu correo. Explica en español cómo corregirlo paso a paso, para quien recién empieza a publicar código. TypeScript, React y Cloudflare.
+
+[Revisar un repo](https://ojito.gambi2204.workers.dev) · [Ayudar a sumar más reglas](https://github.com/Gambi2204/ojito/blob/main/CONTRIBUTING.md)
+
 ## En qué trabajo
 
 **Ecosistema TECCO**
